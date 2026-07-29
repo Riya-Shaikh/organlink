@@ -1,0 +1,73 @@
+
+/* Global body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa; /* Light gray background */
+  color: #212529; /* Default text color */
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: none;
+  color: #0d6efd; /* Bootstrap primary color */
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* Modals (if you use custom modal overrides) */
+.modal-content {
+  border-radius: 1rem;
+}
+
+/* Custom scrollbar (optional) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+/* Utility classes (optional) */
+.text-emerald {
+  color: #10b981; /* Emerald green */
+}
+
+.bg-emerald {
+  background-color: #10b981;
+}
+
+.shadow-custom {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+/* index.css or Footer.css */
+footer a {
+  color: #ffffff; /* or any light color for contrast */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #38b000; /* optional: change color on hover */
+}
